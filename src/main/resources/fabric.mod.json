@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "entityfinder",
+	"version": "${version}",
+	"name": "Entity Finder",
+	"description": "Search, track, and highlight nearby mobs and players.",
+	"authors": [
+		"HitoriStudios"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/entityfinder/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"com.hitori.entityfinder.EntityFinder"
+		],
+		"client": [
+			"com.hitori.entityfinder.client.EntityFinderClient"
+		],
+		"modmenu": [
+			"com.hitori.entityfinder.client.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		"entityfinder.mixins.json",
+		{
+			"config": "entityfinder.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

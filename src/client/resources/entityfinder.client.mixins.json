@@ -1,0 +1,16 @@
+
+{
+	"required": true,
+	"package": "com.hitori.entityfinder.client.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"EntityGlowMixin",
+		"EntityOutlineAlphaMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
